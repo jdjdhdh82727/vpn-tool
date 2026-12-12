@@ -1,4 +1,4 @@
-module github.com/jdjdhdh82727/vpn-tool-go
+module github.com/jdjdhdh82727/vpn-tool
 
 go 1.26.4
 
